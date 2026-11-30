@@ -1,6 +1,6 @@
-**Probabl x DecideOM · Skore agent workshop**
+**Probabl x DecideOM · Skore agent tutorial**
 
-# Skore agent workshop, from a question to a model you can defend
+# Skore agent tutorial, from a question to a model you can defend
 
 A hands-on session to take Skore agent in hand on a real use case: a fraud classifier for card transactions. You steer, question and decide. The agent runs the experiments and keeps the trace.
 
@@ -59,7 +59,7 @@ A laptop with a recent browser. Nothing to install locally.
 ### The environment, shared on the day
 
 - A link to a hosted VS Code environment and a password.
-- When prompted, enter your **first name**, then start a project. Each project is your own copy of the workshop, so files never get mixed between participants. To try another approach from scratch, click **Change project** at the bottom left of VS Code and start a new one. Your other projects stay as they are.
+- When prompted, enter your **first name**, then start a project. Each project is your own copy of the tutorial, so files never get mixed between participants. To try another approach from scratch, click **Change project** at the bottom left of VS Code and start a new one. Your other projects stay as they are.
 - Everything is pre-installed: Python packages, the agent harness (`pi`) and the Skore extensions.
 - The fraud dataset is already in `data/`.
 
