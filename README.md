@@ -1,1 +1,1 @@
-Skore Technical Enablement Tutorial for Decideom
+Skore Technical Enablement Tutorial for DecideOM

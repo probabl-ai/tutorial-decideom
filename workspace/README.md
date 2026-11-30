@@ -1,10 +1,10 @@
-**Probabl x \[Customer\] · Skore agent workshop**
+**Probabl x DecideOM · Skore agent workshop**
 
 # Skore agent workshop, from a question to a model you can defend
 
 A hands-on session to take Skore agent in hand on a real use case: a fraud classifier for card transactions. You steer, question and decide. The agent runs the experiments and keeps the trace.
 
-**\[Date\] · 14:00–16:00 · \[Location\]** · 2 h, hands-on · Use case: card fraud
+**1 December 2026 · 14:00–16:00 · Remote** · 2 h, hands-on · Use case: card fraud
 
 ![Skore Hub trade-off chart of average precision against predict time for every run, with the Pareto front highlighted](img/pareto.webp)
 
@@ -23,13 +23,11 @@ Building a predictive model is more than writing code. AI is very good at code, 
 
 ### Agenda at a glance
 
-| Time          | Block                                       | Format                             |
-|---------------|---------------------------------------------|------------------------------------|
-| 14:00 – 14:10 | Welcome and environment check               | Everyone logs in                   |
-| 14:10 – 14:20 | [The methodology behind the agent](#the-methodology-behind-the-agent) | Short walkthrough                  |
-| 14:20 – 15:05 | [**Lab 1 · Classic workflow**](#lab-1--classic-workflow)      | Guided, hands-on                   |
-| 15:05 – 15:50 | [Free exploration](#free-exploration)                   | Your own paths, your own notebooks |
-| 15:50 – 16:00 | [Wrap-up, feedback and next steps](#wrap-up-and-next-steps)   | Group discussion                   |
+| Time          | Block                                                                   | Format                                                                                      |
+|---------------|-------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| 14:00 – 14:15 | Introduction · 15 min                                                   | [Environment check](#before-you-start) and [methodology](#the-methodology-behind-the-agent)    |
+| 14:15 – 15:45 | Hands-on use case · 1 h 30                                               | [Guided workflow](#lab-1--classic-workflow), then [exploration and comparison](#free-exploration) |
+| 15:45 – 16:00 | [Wrap-up and next steps](#wrap-up-and-next-steps) · 15 min                | Group discussion                                                                            |
 
 ### The use case
 
@@ -46,7 +44,7 @@ They join on clean keys and cover January to June 2016.
 
 ## Before you start
 
-*14:00 · 10 min*
+*14:00 – 14:05 · 5 min*
 
 ### Join Skore Hub
 
@@ -75,7 +73,7 @@ Pi is already running in the **pi** tab, next to this guide. Click it and type y
 
 ## The methodology behind the agent
 
-*14:10 · 10 min*
+*14:05 – 14:15 · 10 min*
 
 The agent follows the same steps a senior data scientist would, and records them in a structured workspace. Before the labs, here are the parts you will interact with.
 
@@ -94,13 +92,13 @@ The agent follows the same steps a senior data scientist would, and records them
 
 ## Lab 1 — Classic workflow
 
-*14:20 – 15:05 · 45 min*
+*14:15 – 15:00 · 45 min*
 
 The agent leads the workflow. Your job is to steer it, question it and make the decisions. Suggested prompts are given for each step. In your own words is fine.
 
 ### Step 1 — Setup
 
-*14:20 · about 5 min*
+*14:15 · about 5 min*
 
 One sentence of intent starts the run. The agent reads the folder first and finds only data, with no Python project, no package and no git. Setup comes before any model code.
 
@@ -132,7 +130,7 @@ Answer them as you would on a real project.
 
 ### Step 2 — Explore
 
-*14:25 · about 10 min*
+*14:20 · about 10 min*
 
 Let the agent run its exploratory analysis, then dig into what matters to you. Its findings decide the framing in the next step, so this is where most mistakes are avoided.
 
@@ -176,7 +174,7 @@ The agent checks the paper's claims against the data rather than taking them at 
 
 ### Step 3 — Frame the modelling decision
 
-*14:35 · about 5 min*
+*14:30 · about 5 min*
 
 The agent proposes a target, metric and validation strategy. This is where your business knowledge counts most. Every later experiment reuses these decisions, so this is where you set the rules of the game.
 
@@ -212,7 +210,7 @@ Transactions arrive over time. Should cross-validation respect time order too?
 
 ### Step 4 — Baseline
 
-*14:40 · about 5 min*
+*14:35 · about 5 min*
 
 The agent builds a simple, explainable baseline, here a logistic regression. Each experiment passes the same gates. You approve a design note, the agent builds the pipeline and runs a smoke test, then it evaluates the model on the locked folds. Nothing runs at full scale until you have approved the design.
 
@@ -240,7 +238,7 @@ Numbers from a scikit-learn run of the same baseline on this data, with five tim
 
 ### Step 5 — Audit and triage
 
-*14:45 · about 10 min*
+*14:40 · about 10 min*
 
 After the baseline, the agent audits the experiment. It reads the report back without changing it and runs Skore's checks on it. The audit gives you two things. The checks, which flag issues and tips on the report. And the ideas, questions for the next experiments, each traced to the check or the design note it came from.
 
@@ -280,7 +278,7 @@ The backlog on the project site.
 
 ### Step 6 — Iterate and compare
 
-*14:55 · about 10 min*
+*14:50 · about 7 min*
 
 Run one or two backlog items and compare them with the baseline.
 
@@ -333,7 +331,7 @@ Your scores depend on your choices, so they will differ. When a run stands out, 
 
 ### Step 7 — Share and reproduce
 
-*3 min*
+*14:57 · about 3 min*
 
 Every report has an ID. Give it to a colleague and they load the same run, with its metrics, its pipeline and its checks.
 
@@ -347,13 +345,13 @@ Auto-commit was on, so each stage is also a git commit. Any run can be checked o
 
 ## Free exploration
 
-*15:05 · 45 min*
+*15:00 – 15:45 · 45 min*
 
-Pick whatever interests you most. Some suggestions.
+Start by adding a business metric and comparing TabICL with your other candidates, then explore whatever interests you most. Some suggestions.
 
 - **A custom business metric.** Describe what a decision costs and ask the agent to build a metric for it, then register it with [`report.metrics.add()`](https://docs.skore.probabl.ai/0.29/reference/api/skore.CrossValidationReport.metrics.add.html). Or try a metric that breaks on this data, accuracy at 1.9% fraud, and see how it is challenged.
 - **Your own checks** with [`report.checks.add()`](https://docs.skore.probabl.ai/0.29/reference/api/skore.CrossValidationReport.checks.add.html). Ask the agent to add one and rerun the audit.
-- **Tabular foundation models.** Ask the agent to try TabICL or TabPFN on the same time windows as every other run.
+- **Tabular foundation models.** Ask the agent to try TabICL on the same time windows and with the same checks as every other run. If time allows, also try TabPFN.
 - **Setting the alert cutoff.** Ask the agent to use your Lab 1 model to rank payments for manual review within an alert budget. What can this ranking tell us, and what can't it? A high score flags a payment for review, it does not prove fraud.
 
 **Tip · a business metric for fraud.** The scikit-learn example [Post-tuning the decision threshold for cost-sensitive learning](https://scikit-learn.org/stable/auto_examples/model_selection/plot_cost_sensitive_learning.html) scores each decision in euros. Refusing a fraud gains 50, accepting a fraud loses its amount, refusing a legitimate payment costs 5, and accepting one earns 2% of its amount.
@@ -371,12 +369,12 @@ def business_metric(y_true, y_pred, amount):
 
 ## Wrap-up and next steps
 
-*15:50 · 10 min*
+*15:45 – 16:00 · 15 min*
 
 - What worked, what was missing, what you would need to use this on your own projects.
 - Fraud labels arrive late, after chargebacks. How long a gap should the split leave, and what would make the labels more reliable?
 - How often would you refit this model in production, and what would trigger it?
-- Going further: how Probabl can support \[Customer\] in adapting the agent to your own methods (for example, starting a project from an ML use-case "ID card"), working alongside your engineers so the know-how stays with your team.
+- Going further: how Probabl can support DecideOM in adapting the agent to your own methods (for example, starting a project from an ML use-case "ID card"), working alongside your engineers so the know-how stays with your team.
 
 ### Go further
 
