@@ -1,0 +1,24 @@
+*~
+*#
+__pycache__/
+*/__pycache__/
+*.py[cod]
+.Python
+.ipynb_checkpoints/
+.vscode
+.DS_Store
+
+# Python virtual environment
+.venv/
+
+# Local secrets
+gcp/local.env
+
+# Local runs of the image (gcp/README.md, "Trying it locally")
+gcp/participants/
+
+# Installed agent skills and local agent state
+.agents/
+**/.pi/**
+!**/.pi/settings.json
+.skore/
