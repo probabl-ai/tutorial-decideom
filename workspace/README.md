@@ -50,7 +50,7 @@ They join on clean keys and cover January to June 2016.
 
 Open the invitation and create an account if you don't have one.
 
-[Open the Skore Hub invitation →](https://api.skore.probabl.ai/identity/invitations/7f0e2d8c-885d-4b62-8a6c-fc8a5ac12859?success_uri=https://skore.probabl.ai/login/success)
+[Open the Skore Hub invitation →](https://api.skore.probabl.ai/identity/invitations/123bb7d6-aab5-44b1-bb10-c46afddb5aab?success_uri=https://skore.probabl.ai/login/success)
 
 ### What you need
 
